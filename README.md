@@ -4,6 +4,8 @@
 
 [Email](mailto:maanavshah09@gmail.com) · [LinkedIn](https://www.linkedin.com/in/maanav-shah-64217424a) · [Portfolio](https://maanavshah.vercel.app/)
 
+<img src="assets/terminal.svg" alt="Terminal card: Maanav Shah, Software Dev Intern, applied AI systems and local-first agents, co-author of an IEEE ICSCDS-2025 paper">
+
 ## Build
 
 | Project | What it is | Stack |

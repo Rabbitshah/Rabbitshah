@@ -31,7 +31,7 @@ def test_fetch_failure_leaves_files_untouched(tmp_path, monkeypatch):
 def test_success_writes_both_valid_files(tmp_path, monkeypatch):
     monkeypatch.setattr(build, "fetch_profile_stats", lambda *a: SAMPLE)
     assert build.main(str(tmp_path)) == 0
-    for name in ("hero.svg", "stats.svg"):
+    for name in ("hero.svg", "stats.svg", "terminal.svg"):
         ET.fromstring((tmp_path / name).read_text())
 
 
